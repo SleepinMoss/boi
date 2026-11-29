@@ -59,9 +59,9 @@ Converting a video to .boi
    ```
 
 ## How how how how how
-FFmpeg black magic.../
-Just kidding, it is quite simple actually, so how the conversion works is, it first convert video to a smaller size and turn it grayscale using FFmpeg. FFmpeg also extracts every frame and passes it to the scropt. The script reads each pixel value (how bright or dark it is), converts it into a character (#, @, %, etc.), and puts it into a list. Also while converting, it compresses every line (horizontally) using Run-Length Encoding (RLE), basically it looks for repeating character and put how many times its being repeated instead of saving every character (##### turns into 5#). Finally, it saves the whole list containing each pixel of every frame to a .boi file. Thats it!/
-How it runs video? This is very simple, it just reads every line of .boi file and print it to the terminal. After a whole frame is printed, it will pause then prints another frame (how long a frame pause is decided by one divided by the number of FPS a video has. For example, a 30 FPS video will pause 0.033 second each frame). How does it decode the compression? It simply detects if it sees a number, then repeat the next character after that number (5# to #####)./
+FFmpeg black magic...\
+Just kidding, it is quite simple actually, so how the conversion works is, it first convert video to a smaller size and turn it grayscale using FFmpeg. FFmpeg also extracts every frame and passes it to the scropt. The script reads each pixel value (how bright or dark it is), converts it into a character (#, @, %, etc.), and puts it into a list. Also while converting, it compresses every line (horizontally) using Run-Length Encoding (RLE), basically it looks for repeating character and put how many times its being repeated instead of saving every character (##### turns into 5#). Finally, it saves the whole list containing each pixel of every frame to a .boi file. Thats it!\
+How it runs video? This is very simple, it just reads every line of .boi file and print it to the terminal. After a whole frame is printed, it will pause then prints another frame (how long a frame pause is decided by one divided by the number of FPS a video has. For example, a 30 FPS video will pause 0.033 second each frame). How does it decode the compression? It simply detects if it sees a number, then repeat the next character after that number (5# to #####).\
 Audio? Haha, i just make it plays another audio file in the background
 
 ## License
