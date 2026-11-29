@@ -3,6 +3,23 @@ An ascii video file format
 ## Interesting, tell me more
 So basically, this is a script which allows you to convert any videos in general to an ascii format. You can run the video on your terminal, and like... larp. Things like that.
 ## Usage
-First of all, you need to make sure you have FFmpeg and python installed
-## Why, how, when, what, who
-Why I made this project? A few months ago, i made a fake os, more like a shell actually, it has its own video player and a video format. I ported Bad Apple, extracted each frame with vlc, reading every pixel with imagemagick and pillow, converted it to a character corresponding to the value of each pixel, then put it in a json file. A few months later im thinking, i should make a dedicated converter for it, to make the process fully automatic. I even heard of this masterpiece called ffmpeg which apparently used everywhere. With ffmpeg, i managed to get the converting very quick and automatic. But then, i noticed that the file size is somehow bigger than the original video, i mean.. i converted it to ascii format, one pixel one character. How is this possible? That question ladies and gentlemen is what brought me here. I basically ditched json, and decided to make my own file format. So i separated this project with my fake shell. I compressed it with a method or so called RLE. Which basically does, instead of storing multiple character in a row, it stores how many time a character is repeated. So ##### becomes 5#. Then i had to make my video runner run it, implement some black magic and it can runs! Previously, i converted an episode of a series, 30 minutes 30 fps 480p 250 mb, to 1.8 gb. Now i managed to compress it down to 300 mb. Then i was like, its boring to watch without audio, so i pretty quickly add one. Although, the format doesn't have audio, you can run the video with an external audio simultaneously. Then i added some polish like centered the video, added pause, and now it has a media player. Although i am planning to add skip, rewind, and a proper audio inside the file.
+1. Make sure python and FFmpeg is installed
+2. Install the code, and unzip it
+3. Make the script executable
+   ```
+   cd /Path/To/The/Folder
+   chmod +x boi.py
+   ```
+4. Run it
+   To convert:
+   ```
+   boi convert video.mp4
+   ```
+   To run:
+   ```
+   boi run video.boi
+   ```
+   You can also run video with an audio:
+   ```
+   boi run video.boi audio.m4a
+   ```
