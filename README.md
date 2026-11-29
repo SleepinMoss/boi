@@ -5,10 +5,11 @@ So basically, this is a script which allows you to convert any videos in general
 ## Usage
 1. Make sure python and FFmpeg is installed
 2. Install the code, and unzip it
-3. Make the script executable
+3. Make the script executable, and move it to local/bin
    ```
    cd /Path/To/The/Folder
    chmod +x boi.py
+   cp boi.py ~/.local/bin/boi
    ```
 4. Run it\
    To convert:
