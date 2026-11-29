@@ -6,9 +6,13 @@ So basically, this is a script which allows you to convert any videos in general
 
 ### Screenshot
 
-<img width="1288" height="720" alt="image" src="https://github.com/user-attachments/assets/2cf905a8-4d5c-4178-a344-ecece1ded007" />
+<img width="480" height="270" alt="boiRun" src="https://github.com/user-attachments/assets/f6c84fa7-6300-41b5-b71d-2cae40ae604e" />
 
 The Amazing Digital Circus converted to .boi file format.
+
+<img width="480" height="270" alt="boiConvert" src="https://github.com/user-attachments/assets/79d2b729-2549-4c22-9be3-e0820838e19d" />
+
+Converting a video to .boi
 
 ## Usage
 1. Make sure python and FFmpeg is installed
