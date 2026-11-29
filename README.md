@@ -10,7 +10,7 @@ So basically, this is a script which allows you to convert any videos in general
    cd /Path/To/The/Folder
    chmod +x boi.py
    ```
-4. Run it
+4. Run it\n
    To convert:
    ```
    boi convert video.mp4
